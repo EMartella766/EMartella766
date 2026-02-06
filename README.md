@@ -1,4 +1,9 @@
-## Hi there 👋
+## Hi👋
+## I am Emanuele, and I'm currently a CS student really interested in game systems, AI and also creating art.
+
+## I enjoy building real-time systems and how AI can be integrated into games to support gameplay and creative workflows.
+
+## I am currently looking for a placement!
 
 <!--
 **EMartella766/EMartella766** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
